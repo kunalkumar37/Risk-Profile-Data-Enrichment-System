@@ -1,0 +1,54 @@
+# Application Configuration
+# This file contains all the configurable parameters for the data enrichment pipeline
+
+app:
+  # Input and output file paths
+  input-file: input.csv
+  output-file: output.csv
+  
+  # Search configuration
+  search:
+    # Maximum number of search results to process per query
+    max-results-per-query: 5
+    # Delay between search requests in milliseconds (rate limiting)
+    delay-between-searches: 2000
+    # Maximum retries for failed searches
+    max-retries: 3
+    # Search engine to use (google, bing, duckduckgo)
+    engine: google
+  
+  # Browser automation settings
+  browser:
+    # Run browser in headless mode (true for production, false for debugging)
+    headless: true
+    # Browser type (chrome, firefox, edge)
+    type: chrome
+    # Page load timeout in seconds
+    page-timeout: 30
+    # Implicit wait timeout in seconds
+    implicit-wait: 10
+  
+  # Extraction settings
+  extraction:
+    # Minimum confidence score for extracted data (0.0 to 1.0)
+    min-confidence: 0.5
+    # Maximum number of profile URLs to extract per person
+    max-profile-urls: 3
+
+# Spring Boot configuration
+spring:
+  application:
+    name: risk-profile-enrichment
+  main:
+    # This prevents Spring Boot from starting a web server
+    web-application-type: none
+    # Allow circular references if needed (generally avoid, but useful for complex DI)
+    allow-circular-references: false
+
+# Logging configuration
+logging:
+  level:
+    root: INFO
+    com.riskprofile: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"

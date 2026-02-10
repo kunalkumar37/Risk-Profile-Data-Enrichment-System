@@ -1,0 +1,11 @@
+D:\risk-profile-enrichment\risk-profile-enrichment\src\main\java\com\riskprofile\model\SearchQuery.java
+D:\risk-profile-enrichment\risk-profile-enrichment\src\main\java\com\riskprofile\DataEnrichmentApplication.java
+D:\risk-profile-enrichment\risk-profile-enrichment\src\main\java\com\riskprofile\orchestrator\EnrichmentOrchestrator.java
+D:\risk-profile-enrichment\risk-profile-enrichment\src\main\java\com\riskprofile\model\UserRecord.java
+D:\risk-profile-enrichment\risk-profile-enrichment\src\main\java\com\riskprofile\service\CsvService.java
+D:\risk-profile-enrichment\risk-profile-enrichment\src\main\java\com\riskprofile\service\ExtractionService.java
+D:\risk-profile-enrichment\risk-profile-enrichment\src\main\java\com\riskprofile\service\QueryGenerationService.java
+D:\risk-profile-enrichment\risk-profile-enrichment\src\main\java\com\riskprofile\model\EnrichedUserRecord.java
+D:\risk-profile-enrichment\risk-profile-enrichment\src\main\java\com\riskprofile\model\SearchResult.java
+D:\risk-profile-enrichment\risk-profile-enrichment\src\main\java\com\riskprofile\config\AppConfig.java
+D:\risk-profile-enrichment\risk-profile-enrichment\src\main\java\com\riskprofile\service\SearchService.java
